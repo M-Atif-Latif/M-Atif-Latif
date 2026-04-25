@@ -1,13 +1,13 @@
 <div align="center">
 
 <!-- HEADER TERMINAL BLOCK -->
-```
+<pre>
 ╔══════════════════════════════════════════════════════════════════════════════╗
 ║  > INITIALIZING PROFILE · Muhammad Atif Latif · Senior Engineer & AI/ML Architect  ║
 ║  > STATUS: Open to consulting · collaborations · speaking engagements        ║
 ║  > UPTIME: 15+ years · 20+ production systems · 50+ engineers mentored       ║
 ╚══════════════════════════════════════════════════════════════════════════════╝
-```
+</pre>
 
 </div>
 
@@ -15,7 +15,7 @@
 
 <div align="center">
 
-# `{ Muhammad Atif Latif }`
+# { Muhammad Atif Latif }
 
 **Senior Software Engineer · AI/ML Architect · Data Science Specialist**
 
@@ -42,7 +42,7 @@
 
 <br>
 
-## `// 00 · IMPACT BY THE NUMBERS`
+## // 00 · IMPACT BY THE NUMBERS
 
 <br>
 
@@ -60,7 +60,7 @@
 
 <br>
 
-## `// 01 · WHO I AM`
+## // 01 · WHO I AM
 
 ```python
 class MuhammadAtifLatif:
@@ -99,7 +99,7 @@ class MuhammadAtifLatif:
 
 <br>
 
-## `// 02 · CORE EXPERTISE`
+## // 02 · CORE EXPERTISE
 
 <br>
 
@@ -107,7 +107,7 @@ class MuhammadAtifLatif:
 <tr>
 <td width="50%" valign="top">
 
-### 🧠 `AI & Machine Learning`
+### 🧠 AI & Machine Learning
 Production-grade deep learning systems built for the real world — CNNs, RNNs, Transformers, GANs. From research to inference at scale.
 
 **Domains:**
@@ -121,7 +121,7 @@ Production-grade deep learning systems built for the real world — CNNs, RNNs, 
 </td>
 <td width="50%" valign="top">
 
-### ⚙️ `Software Architecture`
+### ⚙️ Software Architecture
 Distributed microservices, event-driven pipelines, and high-availability platforms. Domain-driven design. SOLID principles. Systems that survive production.
 
 **Patterns:**
@@ -137,7 +137,7 @@ Distributed microservices, event-driven pipelines, and high-availability platfor
 <tr>
 <td width="50%" valign="top">
 
-### ☁️ `Cloud & Infrastructure`
+### ☁️ Cloud & Infrastructure
 Multi-cloud architect across AWS, GCP, and Azure. Infrastructure as Code. Container orchestration. Edge computing. Built to scale, built to last.
 
 **Stack:**
@@ -151,7 +151,7 @@ Multi-cloud architect across AWS, GCP, and Azure. Infrastructure as Code. Contai
 </td>
 <td width="50%" valign="top">
 
-### 📊 `Data Engineering`
+### 📊 Data Engineering
 End-to-end ETL/ELT pipelines, real-time streaming architectures, and lakehouse designs that transform raw data into business-critical intelligence.
 
 **Stack:**
@@ -172,7 +172,7 @@ End-to-end ETL/ELT pipelines, real-time streaming architectures, and lakehouse d
 
 <br>
 
-## `// 03 · TECHNOLOGY ARSENAL`
+## // 03 · TECHNOLOGY ARSENAL
 
 <br>
 
@@ -251,7 +251,7 @@ End-to-end ETL/ELT pipelines, real-time streaming architectures, and lakehouse d
 
 <br>
 
-## `// 04 · GITHUB INTELLIGENCE`
+## // 04 · GITHUB INTELLIGENCE
 
 <br>
 
@@ -285,7 +285,7 @@ End-to-end ETL/ELT pipelines, real-time streaming architectures, and lakehouse d
 
 <br>
 
-## `// 05 · ACHIEVEMENTS`
+## // 05 · ACHIEVEMENTS
 
 <br>
 
@@ -301,7 +301,7 @@ End-to-end ETL/ELT pipelines, real-time streaming architectures, and lakehouse d
 
 <br>
 
-## `// 06 · TOP CONTRIBUTIONS`
+## // 06 · TOP CONTRIBUTIONS
 
 <br>
 
@@ -317,7 +317,7 @@ End-to-end ETL/ELT pipelines, real-time streaming architectures, and lakehouse d
 
 <br>
 
-## `// 07 · DOMAIN SPECIALIZATIONS`
+## // 07 · DOMAIN SPECIALIZATIONS
 
 <br>
 
@@ -348,7 +348,7 @@ End-to-end ETL/ELT pipelines, real-time streaming architectures, and lakehouse d
 
 <br>
 
-## `// 08 · LEADERSHIP & PHILOSOPHY`
+## // 08 · LEADERSHIP & PHILOSOPHY
 
 <br>
 
@@ -371,7 +371,7 @@ End-to-end ETL/ELT pipelines, real-time streaming architectures, and lakehouse d
 
 <br>
 
-## `// 09 · THOUGHT LEADERSHIP`
+## // 09 · THOUGHT LEADERSHIP
 
 <br>
 
@@ -396,7 +396,7 @@ End-to-end ETL/ELT pipelines, real-time streaming architectures, and lakehouse d
 
 <br>
 
-## `// 10 · OPEN TO`
+## // 10 · OPEN TO
 
 <br>
 
@@ -428,7 +428,7 @@ speaking:
 
 <br>
 
-## `// 11 · CONNECT`
+## // 11 · CONNECT
 
 <br>
 
@@ -452,7 +452,7 @@ speaking:
 
 <div align="center">
 
-### `> If my work helps you, consider supporting it:`
+### > If my work helps you, consider supporting it:
 
 [![Buy Me A Coffee](https://img.shields.io/badge/Buy_Me_A_Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/muhammadatiflatif)
 
@@ -464,18 +464,16 @@ speaking:
 
 <br>
 
-```
+<pre>
 ╔═══════════════════════════════════════════════════════════════╗
 ║         ⭐ Star my repos if you find them useful              ║
 ║         🔔 Follow for updates on new projects                 ║
 ║         🤝 Let's build something extraordinary together        ║
 ╚═══════════════════════════════════════════════════════════════╝
-```
+</pre>
 
 <br>
 
-![Profile Views](https://visitcount.itsvg.in/api?id=M-Atif-Latif&icon=2&color=0)
-
-**`[ M-Atif-Latif · Senior Engineer & AI/ML Architect · Pakistan ]`**
+**[ M-Atif-Latif · Senior Engineer & AI/ML Architect · Pakistan ]**
 
 </div>
